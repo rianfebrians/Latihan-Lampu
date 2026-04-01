@@ -1,0 +1,123 @@
+<html>
+  <head lang="en">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css" rel="stylesheet" />
+    <title>Cetrekan</title>
+  </head>
+  <body class="bg-gray-900 text-white p-5 md:p-10">
+    <h1 class="text-center text-3xl font-bold mb-10 text-yellow-400">💡 SMART HOME - KREASIKU</h1>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-5xl mx-auto">
+      <!--Ruang Keluarga-->
+      <div class="p-6 bg-gray-800 rounded-2xl border border-gray-700 shadow-xl">
+        <div class="flex justify-between items-center mb-6">
+          <h2 class="text-xl font-bold">Ruang Keluarga</h2>
+          <label class="relative inline-flex items-center cursor-pointer">
+            <input type="checkbox" id="grup-keluarga" class="sr-only peer" onchange="saklarGrup('keluarga')" />
+            <div
+              class="w-11 h-6 bg-gray-600 rounded-full peer peer-checked:after:translate-x-full peer-checked:bg-blue-500 after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all"
+            ></div>
+          </label>
+        </div>
+        <div class="flex justify-around">
+          <div class="text-center">
+            <img src="assets/off.gif" id="lampu1" class="w-16 mb-2" />
+            <input type="checkbox" id="default-toggle1" onchange="saklar()" class="w-5 h-5 accent-yellow-400" />
+          </div>
+          <div class="text-center">
+            <img src="assets/off.gif" id="lampu2" class="w-16 mb-2" />
+            <input type="checkbox" id="default-toggle2" onchange="saklar()" class="w-5 h-5 accent-yellow-400" />
+          </div>
+          <div class="text-center">
+            <img src="assets/off.gif" id="lampu3" class="w-16 mb-2" />
+            <input type="checkbox" id="default-toggle3" onchange="saklar()" class="w-5 h-5 accent-yellow-400" />
+          </div>
+        </div>
+      </div>
+      <!--Ruang Keluarga End-->
+
+      <!--Ruang Makan-->
+      <div class="p-6 bg-gray-800 rounded-2x1 border border-gray-700 shadow-x1">
+        <div class="flex justify-between items-center mb-6">
+          <h2 class="text-xl font-bold">Ruang Makan</h2>
+          <label class="relative inline-flex items-center cursor-pointer">
+            <input type="checkbox" id="grup-makan" class="sr-only peer" onchange="saklarGrup('makan')" />
+            <div
+              class="w-11 h-6 bg-gray-600 rounded-full peer peer-checked:after:translate-x-full peer-checked:bg-blue-500 after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all"
+            ></div>
+          </label>
+        </div>
+        <div class="flex justify-around">
+          <div class="text-center">
+            <img src="assets/off.gif" id="lampu4" class="w-16 mb-2" />
+            <input type="checkbox" id="default-toggle4" onchange="saklar()" class="w-5 h-5 accent-yellow-400" />
+          </div>
+        </div>
+      </div>
+      <!--Ruang Makan End-->
+
+      <!--RUang Tidur-->
+      <div class="p-6 bg-gray-800 rounded-2x1 border border-gray-700 shadow-x1">
+        <div class="flex justify-between items-center mb-6">
+          <h2 class="text-xl font-bold">Ruang Tidur</h2>
+          <label class="relative inline-flex items-center cursor-pointer">
+            <input type="checkbox" id="grup-tidur" class="sr-only peer" onchange="saklarGrup('tidur')" />
+            <div
+              class="w-11 h-6 bg-gray-600 rounded-full peer peer-checked:after:translate-x-full peer-checked:bg-blue-500 after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all"
+            ></div>
+          </label>
+        </div>
+        <div class="flex justify-around">
+          <div class="text-center">
+            <img src="assets/off.gif" id="lampu5" class="w-16 mb-2" />
+            <input type="checkbox" id="default-toggle5" onchange="saklar()" class="w-5 h-5 accent-yellow-400" />
+          </div>
+          <div class="text-center">
+            <img src="assets/off.gif" id="lampu6" class="w-16 mb-2" />
+            <input type="checkbox" id="default-toggle6" onchange="saklar()" class="w-5 h-5 accent-yellow-400" />
+          </div>
+        </div>
+      </div>
+      <!--RUang Tidur End-->
+
+      <!--Ruang Tamu-->
+      <div class="p-6 bg-gray-800 rounded-2x1 border border-gray-700 shadow-x1">
+        <div class="flex justify-between items-center mb-6">
+          <h2 class="text-xl font-bold">Ruang Tamu</h2>
+          <label class="relative inline-flex items-center cursor-pointer">
+            <input type="checkbox" id="grup-tamu" class="sr-only peer" onchange="saklarGrup('tamu')" />
+            <div
+              class="w-11 h-6 bg-gray-600 rounded-full peer peer-checked:after:translate-x-full peer-checked:bg-blue-500 after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all"
+            ></div>
+          </label>
+        </div>
+        <div class="flex justify-around">
+          <div class="text-center">
+            <img src="assets/off.gif" id="lampu7" class="w-16 mb-2" />
+            <input type="checkbox" id="default-toggle7" onchange="saklar()" class="w-5 h-5 accent-yellow-400" />
+          </div>
+          <div class="text-center">
+            <img src="assets/off.gif" id="lampu8" class="w-16 mb-2" />
+            <input type="checkbox" id="default-toggle8" onchange="saklar()" class="w-5 h-5 accent-yellow-400" />
+          </div>
+          <div class="text-center">
+            <img src="assets/off.gif" id="lampu9" class="w-16 mb-2" />
+            <input type="checkbox" id="default-toggle9" onchange="saklar()" class="w-5 h-5 accent-yellow-400" />
+          </div>
+          <div class="text-center">
+            <img src="assets/off.gif" id="lampu10" class="w-16 mb-2" />
+            <input type="checkbox" id="default-toggle10" onchange="saklar()" class="w-5 h-5 accent-yellow-400" />
+          </div>
+        </div>
+      </div>
+      <!--Ruang Tamu End-->
+
+    </div>
+
+    <!--JavaScript-->
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+    <script src="saklar.js" type="application/javascript"></script>
+  </body>
+</html>
